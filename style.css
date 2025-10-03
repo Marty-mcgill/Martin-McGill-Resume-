@@ -1,0 +1,45 @@
+body 
+{
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: linear-gradient(#fbc2eb 15%, #a6c1ee 100%);
+    background-size: cover;
+}
+
+h1
+{
+    font-weight: bold;
+}
+
+.Header 
+{   
+    
+    text-align: center;
+
+}
+
+
+h2 
+{
+    text-align: center;
+    font-size: medium;
+}
+
+ol li 
+{
+    text-align: center;
+    list-style-type: none;
+    line-height:1.5;
+}
+
+span 
+{
+    margin-left: left;
+}
+
+footer 
+{
+    text-align: center;
+}
